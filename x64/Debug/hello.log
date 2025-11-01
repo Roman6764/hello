@@ -1,0 +1,5 @@
+﻿  lib.cpp
+  test_version.cpp
+  Создание кода...
+C:\Users\Roman\source\repos\hello\hello\lib.cpp(3,10): error C1083: Не удается открыть файл включение: version.h: No such file or directory,
+C:\Users\Roman\source\repos\hello\hello\test_version.cpp(5,10): error C1083: Не удается открыть файл включение: boost/test/unit_test.hpp: No such file or directory,
